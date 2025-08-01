@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>美好生活的架构</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+<header>
+  <h1>美好生活的架构</h1>
+  <p>亚瑟·布鲁克斯思想中科学与智慧的融合</p>
+</header>
+
+<main>
+  <section id="intro">
+    <h2>🏛️ 引言：幸福为何需要重建？</h2>
+    <p>幸福不是被发现的，而是被构建的。</p>
+  </section>
+
+  <section id="structure">
+    <h2>⚖️ 幸福的基础结构</h2>
+    <ul>
+      <li>享乐（Hedonia）：感觉良好</li>
+      <li>意义（Eudaimonia）：成为好人</li>
+    </ul>
+  </section>
+
+  <section id="framework">
+    <h2>🧭 现代三步框架</h2>
+    <ol>
+      <li>认识你自己</li>
+      <li>补足另一面</li>
+      <li>打造“是-是”组合</li>
+    </ol>
+  </section>
+
+  <section id="pillars">
+    <h2>❤️ 四大支柱</h2>
+    <ul>
+      <li>信仰</li>
+      <li>家庭</li>
+      <li>友谊</li>
+      <li>工作</li>
+    </ul>
+  </section>
+
+  <section id="pain">
+    <h2>🌧️ 穿越痛苦</h2>
+    <p>痛苦是美德的训练场，悔恨是指南针。</p>
+  </section>
+
+  <section id="start">
+    <h2>🏗️ 开始构建你的Eudaimonic生活</h2>
+    <p>今天就开始，像建筑师一样设计你的人生。</p>
+  </section>
+</main>
+
+<footer>
+  <p>© 2025 - 基于亚瑟·布鲁克斯思想整理</p>
+</footer>
+
+</body>
+</html> 
